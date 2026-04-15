@@ -1,0 +1,56 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "WjGKmsRa2CS4LoTG4hvUh"
+uri = "file://artifacts/bubble-rescue/assets/images/icon.png"
+type = "image"
+title = "bubble rescue app icon"
+
+[[generated]]
+id = "MIIq3oyc6foKM3oZa7LlX"
+uri = "file://artifacts/bubble-rescue/assets/images/creature_butterfly.png"
+type = "image"
+title = "butterfly creature"
+
+[[generated]]
+id = "GBaxV5lj2TFchEik2WbJO"
+uri = "file://artifacts/bubble-rescue/assets/images/creature_fairy.png"
+type = "image"
+title = "fairy creature"
+
+[[generated]]
+id = "W5LAY8Uf4DFT94dlzFYcI"
+uri = "file://artifacts/bubble-rescue/assets/images/creature_dragon.png"
+type = "image"
+title = "baby dragon creature"
+
+[[generated]]
+id = "IGIbMYP5piRZnDWmyPb2w"
+uri = "file://artifacts/bubble-rescue/assets/images/creature_cat.png"
+type = "image"
+title = "cat creature in bubble"
+
+[[generated]]
+id = "w7XTH6zrosW-xWkcotA7O"
+uri = "file://artifacts/bubble-rescue/assets/images/creature_spirit.png"
+type = "image"
+title = "moon spirit creature"
+
+[[generated]]
+id = "WHQGiBsi0zs6BvoWUu0m0"
+uri = "file://artifacts/bubble-rescue/assets/images/creature_firefly.png"
+type = "image"
+title = "firefly creature"
+
+[[generated]]
+id = "FVFYCZtaoBR60noWBCIom"
+uri = "file://artifacts/bubble-rescue/assets/images/creature_bird.png"
+type = "image"
+title = "bird creature"
+
+[[generated]]
+id = "mxgzdXhAJLM6P9aZycIQ8"
+uri = "file://artifacts/bubble-rescue/assets/images/treasure_chest.png"
+type = "image"
+title = "treasure chest collection"
